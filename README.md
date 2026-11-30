@@ -14,11 +14,11 @@ x install ast-grep
 
 ## Code insight
 
-Total: **82,359** lines of code across **250** files in the top 5 languages.
+Total: **82,447** lines of code across **250** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 40,734 | 1,196 | 3,809 | 160 |
+| Rust | 40,822 | 1,196 | 3,811 | 160 |
 | Json | 34,190 | 0 | 0 | 53 |
 | Yaml | 3,614 | 2 | 0 | 14 |
 | JavaScript | 1,613 | 60 | 120 | 9 |
@@ -38,22 +38,22 @@ Total: **82,359** lines of code across **250** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 16,762 · **Forks**: 520 · **Open issues**: 778 · **Contributors**: 108
+- **Stars**: 16,778 · **Forks**: 520 · **Open issues**: 778 · **Contributors**: 109
 
 ## Totals (cumulative)
 
-- **Releases**: 188 · **Merged PRs**: 1898 · **Open PRs**: 3 · **Closed issues**: 742 · **Open issues**: 36 · **Commits**: 4512
+- **Releases**: 188 · **Merged PRs**: 1899 · **Open PRs**: 3 · **Closed issues**: 742 · **Open issues**: 36 · **Commits**: 4513
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 3 | 59 | 2 | 10 | 0 | 57 |
-| last60d | 2026-09-30 | 5 | 116 | 2 | 17 | 1 | 132 |
-| 90d | 2026-08-31 | 6 | 150 | 2 | 30 | 1 | 164 |
-| last180d | 2026-06-02 | 11 | 293 | 2 | 67 | 4 | 355 |
-| 360d | 2025-12-04 | 23 | 501 | 3 | 119 | 8 | 703 |
-| last720d | 2024-12-09 | 58 | 981 | 3 | 254 | 16 | 1642 |
+| 30d | 2026-10-31 | 3 | 60 | 2 | 10 | 0 | 58 |
+| last60d | 2026-10-01 | 5 | 117 | 2 | 17 | 1 | 133 |
+| 90d | 2026-09-01 | 5 | 149 | 2 | 30 | 1 | 165 |
+| last180d | 2026-06-03 | 11 | 293 | 2 | 66 | 4 | 356 |
+| 360d | 2025-12-05 | 23 | 502 | 3 | 119 | 8 | 704 |
+| last720d | 2024-12-10 | 58 | 982 | 3 | 254 | 16 | 1643 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for ast-grep lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:01:23Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:19:26Z._
