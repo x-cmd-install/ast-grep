@@ -38,22 +38,22 @@ Total: **82,447** lines of code across **250** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 16,804 · **Forks**: 524 · **Open issues**: 778 · **Contributors**: 109
+- **Stars**: 16,833 · **Forks**: 525 · **Open issues**: 781 · **Contributors**: 109
 
 ## Totals (cumulative)
 
-- **Releases**: 188 · **Merged PRs**: 1900 · **Open PRs**: 5 · **Closed issues**: 742 · **Open issues**: 36 · **Commits**: 4514
+- **Releases**: 188 · **Merged PRs**: 1900 · **Open PRs**: 5 · **Closed issues**: 743 · **Open issues**: 38 · **Commits**: 4514
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 3 | 58 | 4 | 8 | 0 | 59 |
-| last60d | 2026-10-02 | 5 | 118 | 4 | 17 | 1 | 134 |
-| 90d | 2026-09-02 | 5 | 148 | 4 | 30 | 1 | 166 |
-| last180d | 2026-06-04 | 11 | 293 | 4 | 66 | 4 | 357 |
-| 360d | 2025-12-06 | 23 | 501 | 5 | 119 | 8 | 705 |
-| last720d | 2024-12-11 | 58 | 980 | 5 | 254 | 16 | 1644 |
+| 30d | 2026-11-03 | 2 | 53 | 4 | 7 | 2 | 59 |
+| last60d | 2026-10-04 | 5 | 113 | 4 | 18 | 3 | 134 |
+| 90d | 2026-09-04 | 5 | 147 | 4 | 31 | 3 | 166 |
+| last180d | 2026-06-06 | 11 | 290 | 4 | 67 | 6 | 357 |
+| 360d | 2025-12-08 | 23 | 500 | 5 | 120 | 10 | 705 |
+| last720d | 2024-12-13 | 58 | 980 | 5 | 254 | 18 | 1643 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for ast-grep lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T19:04:46Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T00:10:27Z._
