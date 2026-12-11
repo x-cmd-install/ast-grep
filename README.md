@@ -14,13 +14,13 @@ x install ast-grep
 
 ## Code insight
 
-Total: **82,640** lines of code across **250** files in the top 5 languages.
+Total: **82,740** lines of code across **250** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 40,959 | 1,197 | 3,818 | 160 |
+| Rust | 41,049 | 1,200 | 3,823 | 160 |
 | Json | 34,190 | 0 | 0 | 53 |
-| Yaml | 3,670 | 2 | 0 | 14 |
+| Yaml | 3,680 | 2 | 0 | 14 |
 | JavaScript | 1,613 | 60 | 120 | 9 |
 | TypeScript | 1,092 | 271 | 112 | 14 |
 
@@ -38,22 +38,22 @@ Total: **82,640** lines of code across **250** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 17,099 · **Forks**: 538 · **Open issues**: 785 · **Contributors**: 111
+- **Stars**: 17,116 · **Forks**: 539 · **Open issues**: 786 · **Contributors**: 112
 
 ## Totals (cumulative)
 
-- **Releases**: 188 · **Merged PRs**: 1914 · **Open PRs**: 8 · **Closed issues**: 745 · **Open issues**: 40 · **Commits**: 4528
+- **Releases**: 188 · **Merged PRs**: 1918 · **Open PRs**: 7 · **Closed issues**: 747 · **Open issues**: 39 · **Commits**: 4532
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 2 | 49 | 7 | 6 | 4 | 56 |
-| last60d | 2026-10-11 | 4 | 120 | 7 | 17 | 4 | 141 |
-| 90d | 2026-09-11 | 5 | 155 | 7 | 32 | 5 | 176 |
-| last180d | 2026-06-13 | 11 | 282 | 7 | 68 | 8 | 339 |
-| 360d | 2025-12-15 | 21 | 503 | 8 | 117 | 12 | 696 |
-| last720d | 2024-12-20 | 55 | 967 | 8 | 250 | 20 | 1569 |
+| 30d | 2026-11-11 | 2 | 50 | 6 | 8 | 3 | 60 |
+| last60d | 2026-10-12 | 4 | 123 | 6 | 19 | 3 | 145 |
+| 90d | 2026-09-12 | 5 | 159 | 6 | 33 | 4 | 180 |
+| last180d | 2026-06-14 | 11 | 274 | 6 | 69 | 7 | 343 |
+| 360d | 2025-12-16 | 20 | 507 | 7 | 119 | 11 | 700 |
+| last720d | 2024-12-21 | 55 | 971 | 7 | 252 | 19 | 1573 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for ast-grep lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:49:17Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:56:16Z._
