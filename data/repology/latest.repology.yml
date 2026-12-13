@@ -1,96 +1,96 @@
-- repo: baulk
-  srcname: ast-grep
-  binname: ast-grep
-  visiblename: ast-grep
-  version: 0.51.3
+- repo: pypi
+  srcname: ast-grep-py
+  binname: ast-grep-py
+  visiblename: ast-grep-py
+  version: 0.51.4
   origversion: null
   status: newest
-  summary: A fast and polyglot tool for code searching, linting, rewriting at large scale.
-- repo: alpine_3_21
-  subrepo: community
-  srcname: ast-grep
-  binname: ast-grep
-  visiblename: ast-grep
-  version: 0.28.1
-  origversion: 0.28.1-r0
-  status: outdated
-  summary: A CLI tool for code structural search, lint and rewriting
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: ast-grep
-  binname: ast-grep-bash-completion
-  visiblename: ast-grep-bash-completion
-  version: 0.28.1
-  origversion: 0.28.1-r0
-  status: outdated
-  summary: Bash completions for ast-grep
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: ast-grep
-  binname: ast-grep-fish-completion
-  visiblename: ast-grep-fish-completion
-  version: 0.28.1
-  origversion: 0.28.1-r0
-  status: outdated
-  summary: Fish completions for ast-grep
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: ast-grep
-  binname: ast-grep-zsh-completion
-  visiblename: ast-grep-zsh-completion
-  version: 0.28.1
-  origversion: 0.28.1-r0
-  status: outdated
-  summary: Zsh completions for ast-grep
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: ast-grep
-  binname: ast-grep
-  visiblename: ast-grep
-  version: 0.28.1
-  origversion: 0.28.1-r0
-  status: outdated
-  summary: A CLI tool for code structural search, lint and rewriting
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: ast-grep
-  binname: ast-grep-bash-completion
-  visiblename: ast-grep-bash-completion
-  version: 0.28.1
-  origversion: 0.28.1-r0
-  status: outdated
-  summary: Bash completions for ast-grep
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - MIT
-- repo: crates_io
+  summary: Structural Search and Rewrite code at large scale using precise AST pattern.
+- repo: homebrew
   srcname: ast-grep
   visiblename: ast-grep
-  version: 0.51.3
+  version: 0.51.4
   origversion: null
   status: newest
-  summary: Search and Rewrite code at large scale using precise AST pattern
+  summary: Code searching, linting, rewriting
+- repo: alpine_3_21
+  subrepo: community
+  srcname: ast-grep
+  binname: ast-grep
+  visiblename: ast-grep
+  version: 0.28.1
+  origversion: 0.28.1-r0
+  status: outdated
+  summary: A CLI tool for code structural search, lint and rewriting
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: ast-grep
+  binname: ast-grep-bash-completion
+  visiblename: ast-grep-bash-completion
+  version: 0.28.1
+  origversion: 0.28.1-r0
+  status: outdated
+  summary: Bash completions for ast-grep
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: ast-grep
+  binname: ast-grep-fish-completion
+  visiblename: ast-grep-fish-completion
+  version: 0.28.1
+  origversion: 0.28.1-r0
+  status: outdated
+  summary: Fish completions for ast-grep
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: ast-grep
+  binname: ast-grep-zsh-completion
+  visiblename: ast-grep-zsh-completion
+  version: 0.28.1
+  origversion: 0.28.1-r0
+  status: outdated
+  summary: Zsh completions for ast-grep
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: ast-grep
+  binname: ast-grep
+  visiblename: ast-grep
+  version: 0.28.1
+  origversion: 0.28.1-r0
+  status: outdated
+  summary: A CLI tool for code structural search, lint and rewriting
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: ast-grep
+  binname: ast-grep-bash-completion
+  visiblename: ast-grep-bash-completion
+  version: 0.28.1
+  origversion: 0.28.1-r0
+  status: outdated
+  summary: Bash completions for ast-grep
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - MIT
 - repo: alpine_3_22
   subrepo: community
   srcname: ast-grep
@@ -182,6 +182,13 @@
     - jakub@jirutka.cz
   licenses:
     - MIT
+- repo: homebrew
+  srcname: ast-grep
+  visiblename: ast-grep
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Code searching, linting, rewriting
 - repo: alpine_3_24
   subrepo: community
   srcname: ast-grep
@@ -209,6 +216,58 @@
   licenses:
     - MIT
 - repo: alpine_3_24
+  subrepo: community
+  srcname: ast-grep
+  binname: ast-grep-zsh-completion
+  visiblename: ast-grep-zsh-completion
+  version: 0.28.1
+  origversion: 0.28.1-r0
+  status: outdated
+  summary: Zsh completions for ast-grep
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: ast-grep
+  binname: ast-grep
+  visiblename: ast-grep
+  version: 0.28.1
+  origversion: 0.28.1-r0
+  status: outdated
+  summary: A CLI tool for code structural search, lint and rewriting
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: ast-grep
+  binname: ast-grep-bash-completion
+  visiblename: ast-grep-bash-completion
+  version: 0.28.1
+  origversion: 0.28.1-r0
+  status: outdated
+  summary: Bash completions for ast-grep
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: ast-grep
+  binname: ast-grep-fish-completion
+  visiblename: ast-grep-fish-completion
+  version: 0.28.1
+  origversion: 0.28.1-r0
+  status: outdated
+  summary: Fish completions for ast-grep
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - MIT
+- repo: alpine_3_25
   subrepo: community
   srcname: ast-grep
   binname: ast-grep-zsh-completion
@@ -347,7 +406,7 @@
   visiblename: ast-grep-bin
   version: 0.51.3
   origversion: 0.51.3-1
-  status: newest
+  status: outdated
   summary: A fast and easy tool for code searching, linting, rewriting at large scale
   maintainers:
     - asukaminato@aur
@@ -355,11 +414,26 @@
     - barrow@aur
   licenses:
     - MIT
+- repo: baulk
+  srcname: ast-grep
+  binname: ast-grep
+  visiblename: ast-grep
+  version: 0.51.3
+  origversion: null
+  status: outdated
+  summary: A fast and polyglot tool for code searching, linting, rewriting at large scale.
+- repo: crates_io
+  srcname: ast-grep
+  visiblename: ast-grep
+  version: 0.51.4
+  origversion: null
+  status: newest
+  summary: Search and Rewrite code at large scale using precise AST pattern
 - repo: freebsd
   srcname: textproc/ast-grep
   binname: ast-grep
   visiblename: textproc/ast-grep
-  version: 0.51.3
+  version: 0.51.4
   origversion: null
   status: newest
   summary: CLI tool for code structural search, lint and rewriting
@@ -375,27 +449,13 @@
   origversion: null
   status: outdated
   summary: CLI tool for code structural search, lint, and rewriting
-- repo: homebrew
-  srcname: ast-grep
-  visiblename: ast-grep
-  version: 0.51.3
-  origversion: null
-  status: newest
-  summary: Code searching, linting, rewriting
-- repo: homebrew
-  srcname: ast-grep
-  visiblename: ast-grep
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Code searching, linting, rewriting
 - repo: macports
   srcname: devel/ast-grep
   binname: ast-grep
   visiblename: ast-grep
   version: 0.51.3
   origversion: null
-  status: newest
+  status: outdated
   summary: A CLI tool for code structural search, lint and rewriting.
   maintainers:
     - herbygillot@github
@@ -406,8 +466,8 @@
 - repo: manjaro_stable
   subrepo: extra
   srcname: ast-grep
-  binname: python-ast-grep
-  visiblename: python-ast-grep
+  binname: ast-grep
+  visiblename: ast-grep
   version: 0.51.1
   origversion: 0.51.1-1
   status: outdated
@@ -417,8 +477,8 @@
 - repo: manjaro_stable
   subrepo: extra
   srcname: ast-grep
-  binname: ast-grep
-  visiblename: ast-grep
+  binname: python-ast-grep
+  visiblename: python-ast-grep
   version: 0.51.1
   origversion: 0.51.1-1
   status: outdated
@@ -450,8 +510,8 @@
 - repo: manjaro_unstable
   subrepo: extra
   srcname: ast-grep
-  binname: ast-grep
-  visiblename: ast-grep
+  binname: python-ast-grep
+  visiblename: python-ast-grep
   version: 0.51.1
   origversion: 0.51.1-1
   status: outdated
@@ -461,8 +521,8 @@
 - repo: manjaro_unstable
   subrepo: extra
   srcname: ast-grep
-  binname: python-ast-grep
-  visiblename: python-ast-grep
+  binname: ast-grep
+  visiblename: ast-grep
   version: 0.51.1
   origversion: 0.51.1-1
   status: outdated
@@ -589,12 +649,12 @@
     - MIT
   categories:
     - python313Packages
-- repo: nix_unstable
-  srcname: ast-grep
-  visiblename: ast-grep
+- repo: nix_stable_26_11
+  srcname: python313Packages.ast-grep-cli
+  visiblename: ast-grep-cli
   version: 0.51.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Fast and polyglot tool for code searching, linting, rewriting at large scale
   maintainers:
     - xiaoxiangmoe@gmail.com
@@ -603,12 +663,27 @@
     - christina@cafkafk.com
   licenses:
     - MIT
-- repo: nix_unstable
+  categories:
+    - python313Packages
+- repo: nix_stable_26_11
+  srcname: python313Packages.ast-grep-py
+  visiblename: ast-grep-py
+  version: 0.51.3
+  origversion: null
+  status: outdated
+  summary: Fast and polyglot tool for code searching, linting, rewriting at large scale
+  maintainers:
+    - anthony@nezia.dev
+  licenses:
+    - MIT
+  categories:
+    - python313Packages
+- repo: nix_stable_26_11
   srcname: python314Packages.ast-grep-cli
   visiblename: ast-grep-cli
   version: 0.51.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Fast and polyglot tool for code searching, linting, rewriting at large scale
   maintainers:
     - xiaoxiangmoe@gmail.com
@@ -619,12 +694,12 @@
     - MIT
   categories:
     - python314Packages
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: python314Packages.ast-grep-py
   visiblename: ast-grep-py
   version: 0.51.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Fast and polyglot tool for code searching, linting, rewriting at large scale
   maintainers:
     - anthony@nezia.dev
@@ -632,12 +707,26 @@
     - MIT
   categories:
     - python314Packages
+- repo: nix_stable_26_11
+  srcname: ast-grep
+  visiblename: ast-grep
+  version: 0.51.3
+  origversion: null
+  status: outdated
+  summary: Fast and polyglot tool for code searching, linting, rewriting at large scale
+  maintainers:
+    - xiaoxiangmoe@gmail.com
+    - chmont@protonmail.com
+    - lord-valen@github
+    - christina@cafkafk.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: python313Packages.ast-grep-cli
   visiblename: ast-grep-cli
   version: 0.51.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Fast and polyglot tool for code searching, linting, rewriting at large scale
   maintainers:
     - xiaoxiangmoe@gmail.com
@@ -653,7 +742,7 @@
   visiblename: ast-grep-py
   version: 0.51.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Fast and polyglot tool for code searching, linting, rewriting at large scale
   maintainers:
     - anthony@nezia.dev
@@ -661,6 +750,49 @@
     - MIT
   categories:
     - python313Packages
+- repo: nix_unstable
+  srcname: python314Packages.ast-grep-cli
+  visiblename: ast-grep-cli
+  version: 0.51.3
+  origversion: null
+  status: outdated
+  summary: Fast and polyglot tool for code searching, linting, rewriting at large scale
+  maintainers:
+    - xiaoxiangmoe@gmail.com
+    - chmont@protonmail.com
+    - lord-valen@github
+    - christina@cafkafk.com
+  licenses:
+    - MIT
+  categories:
+    - python314Packages
+- repo: nix_unstable
+  srcname: python314Packages.ast-grep-py
+  visiblename: ast-grep-py
+  version: 0.51.3
+  origversion: null
+  status: outdated
+  summary: Fast and polyglot tool for code searching, linting, rewriting at large scale
+  maintainers:
+    - anthony@nezia.dev
+  licenses:
+    - MIT
+  categories:
+    - python314Packages
+- repo: nix_unstable
+  srcname: ast-grep
+  visiblename: ast-grep
+  version: 0.51.3
+  origversion: null
+  status: outdated
+  summary: Fast and polyglot tool for code searching, linting, rewriting at large scale
+  maintainers:
+    - xiaoxiangmoe@gmail.com
+    - chmont@protonmail.com
+    - lord-valen@github
+    - christina@cafkafk.com
+  licenses:
+    - MIT
 - repo: opensuse_tumbleweed
   subrepo: src-oss
   srcname: ast-grep
@@ -671,34 +803,12 @@
   visiblename: ast-grep
   version: 0.51.3
   origversion: 0.51.3-1.1
-  status: newest
+  status: outdated
   summary: A CLI tool for code structural search, lint and rewriting
   licenses:
     - MIT
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: ast-grep
-  binname: python-ast-grep
-  visiblename: python-ast-grep
-  version: 0.44.1
-  origversion: 0.44.1-1
-  status: outdated
-  summary: CLI tool for code structural search, lint and rewriting
-  licenses:
-    - MIT
-- repo: parabola
-  subrepo: extra
-  srcname: ast-grep
-  binname: ast-grep
-  visiblename: ast-grep
-  version: 0.44.1
-  origversion: 0.44.1-1
-  status: outdated
-  summary: CLI tool for code structural search, lint and rewriting
-  licenses:
-    - MIT
 - repo: pkgsrc_2026_2
   srcname: devel/ast-grep
   binname: ast-grep
@@ -729,7 +839,7 @@
   visiblename: devel/ast-grep
   version: 0.51.3
   origversion: null
-  status: newest
+  status: outdated
   summary: CLI tool for code structural search, lint, and rewriting
   maintainers:
     - pkgsrc-users@netbsd.org
@@ -742,18 +852,10 @@
   origversion: 0.51.0-2
   status: outdated
 - repo: pypi
-  srcname: ast-grep-py
-  binname: ast-grep-py
-  visiblename: ast-grep-py
-  version: 0.51.3
-  origversion: null
-  status: newest
-  summary: Structural Search and Rewrite code at large scale using precise AST pattern.
-- repo: pypi
   srcname: ast-grep-cli
   binname: ast-grep-cli
   visiblename: ast-grep-cli
-  version: 0.51.3
+  version: 0.51.4
   origversion: null
   status: newest
   summary: Structural Search and Rewrite code at large scale using precise AST pattern.
@@ -761,7 +863,7 @@
   subrepo: main
   binname: ast-grep
   visiblename: ast-grep
-  version: 0.51.3
+  version: 0.51.4
   origversion: null
   status: newest
   licenses:
