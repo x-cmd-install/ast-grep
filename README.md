@@ -14,13 +14,13 @@ x install ast-grep
 
 ## Code insight
 
-Total: **83,358** lines of code across **250** files in the top 5 languages.
+Total: **83,552** lines of code across **250** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 41,470 | 1,206 | 3,862 | 160 |
+| Rust | 41,644 | 1,211 | 3,868 | 160 |
 | Json | 34,246 | 0 | 0 | 53 |
-| Yaml | 3,789 | 9 | 0 | 14 |
+| Yaml | 3,809 | 9 | 0 | 14 |
 | JavaScript | 1,636 | 60 | 121 | 9 |
 | TypeScript | 1,092 | 271 | 112 | 14 |
 
@@ -33,27 +33,27 @@ Total: **83,358** lines of code across **250** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.51.4` (2026-12-12)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-18
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 17,105 · **Forks**: 548 · **Open issues**: 786 · **Contributors**: 117
+- **Stars**: 17,131 · **Forks**: 552 · **Open issues**: 788 · **Contributors**: 119
 
 ## Totals (cumulative)
 
-- **Releases**: 189 · **Merged PRs**: 1931 · **Open PRs**: 14 · **Closed issues**: 750 · **Open issues**: 36 · **Commits**: 4548
+- **Releases**: 189 · **Merged PRs**: 1936 · **Open PRs**: 14 · **Closed issues**: 752 · **Open issues**: 36 · **Commits**: 4553
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 2 | 56 | 13 | 11 | 0 | 59 |
-| last60d | 2026-10-17 | 4 | 131 | 13 | 19 | 0 | 139 |
-| 90d | 2026-09-17 | 6 | 166 | 13 | 35 | 1 | 194 |
-| last180d | 2026-06-19 | 12 | 275 | 13 | 67 | 4 | 320 |
-| 360d | 2025-12-21 | 21 | 516 | 14 | 120 | 8 | 704 |
-| last720d | 2024-12-26 | 56 | 977 | 14 | 255 | 16 | 1581 |
+| 30d | 2026-11-18 | 1 | 53 | 13 | 13 | 0 | 64 |
+| last60d | 2026-10-19 | 4 | 130 | 13 | 21 | 0 | 144 |
+| 90d | 2026-09-19 | 6 | 164 | 13 | 31 | 1 | 199 |
+| last180d | 2026-06-21 | 12 | 268 | 13 | 69 | 4 | 325 |
+| 360d | 2025-12-23 | 21 | 518 | 14 | 122 | 8 | 709 |
+| last720d | 2024-12-28 | 56 | 981 | 14 | 255 | 16 | 1582 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for ast-grep lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T13:41:25Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:56:38Z._
