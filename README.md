@@ -33,27 +33,27 @@ Total: **83,596** lines of code across **251** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.51.4` (2026-12-12)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-20
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 17,146 · **Forks**: 552 · **Open issues**: 790 · **Contributors**: 121
+- **Stars**: 17,155 · **Forks**: 554 · **Open issues**: 790 · **Contributors**: 121
 
 ## Totals (cumulative)
 
-- **Releases**: 189 · **Merged PRs**: 1938 · **Open PRs**: 14 · **Closed issues**: 754 · **Open issues**: 36 · **Commits**: 4555
+- **Releases**: 189 · **Merged PRs**: 1939 · **Open PRs**: 15 · **Closed issues**: 754 · **Open issues**: 36 · **Commits**: 4556
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 53 | 13 | 15 | 0 | 54 |
-| last60d | 2026-10-21 | 4 | 121 | 13 | 23 | 0 | 127 |
-| 90d | 2026-09-21 | 6 | 166 | 13 | 33 | 1 | 193 |
-| last180d | 2026-06-23 | 11 | 265 | 13 | 71 | 4 | 312 |
-| 360d | 2025-12-25 | 21 | 519 | 14 | 124 | 8 | 705 |
-| last720d | 2024-12-30 | 56 | 979 | 14 | 255 | 16 | 1577 |
+| 30d | 2026-11-21 | 1 | 53 | 14 | 15 | 0 | 55 |
+| last60d | 2026-10-22 | 4 | 119 | 14 | 23 | 0 | 128 |
+| 90d | 2026-09-22 | 6 | 167 | 14 | 32 | 1 | 194 |
+| last180d | 2026-06-24 | 11 | 265 | 14 | 71 | 4 | 313 |
+| 360d | 2025-12-26 | 21 | 519 | 15 | 124 | 8 | 706 |
+| last720d | 2024-12-31 | 55 | 979 | 15 | 254 | 16 | 1565 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for ast-grep lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T06:02:08Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:26:14Z._
