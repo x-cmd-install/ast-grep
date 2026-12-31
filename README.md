@@ -33,27 +33,27 @@ Total: **85,780** lines of code across **251** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.51.4` (2026-12-12)
-- **Last commit**: 2026-12-30
+- **Last commit**: 2026-12-31
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 17,272 · **Forks**: 579 · **Open issues**: 791 · **Contributors**: 134
+- **Stars**: 17,292 · **Forks**: 581 · **Open issues**: 791 · **Contributors**: 134
 
 ## Totals (cumulative)
 
-- **Releases**: 189 · **Merged PRs**: 1976 · **Open PRs**: 21 · **Closed issues**: 755 · **Open issues**: 36 · **Commits**: 4593
+- **Releases**: 189 · **Merged PRs**: 1979 · **Open PRs**: 27 · **Closed issues**: 755 · **Open issues**: 36 · **Commits**: 4596
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 76 | 18 | 13 | 0 | 78 |
-| last60d | 2026-10-31 | 4 | 137 | 20 | 23 | 0 | 144 |
-| 90d | 2026-10-01 | 6 | 194 | 20 | 30 | 1 | 218 |
-| last180d | 2026-07-03 | 11 | 287 | 20 | 69 | 4 | 339 |
-| 360d | 2026-01-04 | 21 | 544 | 21 | 122 | 7 | 728 |
-| last720d | 2025-01-09 | 54 | 1004 | 21 | 255 | 16 | 1576 |
+| 30d | 2026-12-01 | 1 | 77 | 24 | 13 | 0 | 81 |
+| last60d | 2026-11-01 | 4 | 137 | 26 | 21 | 0 | 147 |
+| 90d | 2026-10-02 | 6 | 197 | 26 | 30 | 1 | 221 |
+| last180d | 2026-07-04 | 11 | 289 | 26 | 69 | 4 | 342 |
+| 360d | 2026-01-05 | 21 | 545 | 27 | 121 | 7 | 731 |
+| last720d | 2025-01-10 | 54 | 1004 | 27 | 255 | 16 | 1579 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for ast-grep lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:26:46Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:28:38Z._
